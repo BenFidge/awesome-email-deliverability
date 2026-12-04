@@ -36,6 +36,7 @@ Tools for checking and validating SPF, DKIM, DMARC, and DNS configuration.
 - [DKIM Validator](https://dkimvalidator.com/) — Send an email and get a full authentication report including DKIM, SPF, and SpamAssassin score.
 - [Mail-Tester](https://www.mail-tester.com/) — Send an email to a unique address, get a spam score (1-10) with SPF/DKIM/DMARC analysis. 3 free tests/day.
 - [Google Admin Toolbox](https://toolbox.googleapps.com/apps/checkmx/) — Check MX records and DNS configuration for Gmail deliverability.
+- [Broadcast Email Header Analyzer](https://sendbroadcast.net/tools/free-email-header-analyzer) — Free, no-signup. Paste message headers to see SPF, DKIM and DMARC results, alignment with the From domain, and delivery delays. Runs in the browser.
 - [DMARC Analyzer](https://www.dmarcanalyzer.com/) — DMARC record validation and reporting.
 - [SPF Record Checker](https://www.kitterman.com/spf/validate.html) — Validate SPF records for syntax and DNS lookup limits.
 
